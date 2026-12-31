@@ -1,0 +1,11 @@
+ISIN,Security Name,Ticker,Status,Last Price (₹),52W High (₹),52W Low (₹),Market Cap (₹ Cr),P/E Ratio,EPS (₹),Dividend Yield (%),P/B Ratio,ROE (%),ROCE (%),Debt-to-Equity,Source URL
+INE669E01016,VODAFONE IDEA LIMITED,NSE:IDEA,Active,10.50,19.18,6.61,72000,N/A (Loss),-4.20,0.00%,N/A,-12.00%,1.20%,8.50,https://www.screener.in/company/IDEA/consolidated/
+INE528G01035,YES BANK LIMITED,NSE:YESBANK,Active,20.50,28.50,15.10,64000,28.5,0.72,0.00%,1.40,4.90%,6.10%,0.00,https://www.screener.in/company/YESBANK/consolidated/
+INE040H01021,SUZLON ENERGY LIMITED,NSE:SUZLON,Active,55.00,86.04,35.50,75000,62.0,0.89,0.00%,16.50,28.00%,24.50%,0.05,https://www.screener.in/company/SUZLON/consolidated/
+INE208A01029,ASHOK LEYLAND LIMITED,NSE:ASHOKLEY,Active,145.00,264.65,134.00,65000,23.3,6.22,2.37%,6.12,27.40%,13.60%,3.28,https://www.screener.in/company/ASHOKLEY/consolidated/
+INE154A01025,ITC LIMITED,NSE:ITC,Active,440.00,528.50,399.35,550000,26.8,16.42,3.12%,7.40,28.40%,36.80%,0.00,https://www.screener.in/company/ITC/consolidated/
+INE062A01020,STATE BANK OF INDIA,NSE:SBIN,Active,810.00,912.00,600.65,723000,10.2,79.40,1.69%,1.75,17.30%,6.50%,0.00,https://www.screener.in/company/SBIN/consolidated/
+INE009A01021,INFOSYS LIMITED,NSE:INFY,Active,1550.00,1990.00,1358.00,643000,24.1,64.30,2.60%,7.20,31.80%,40.10%,0.09,https://www.screener.in/company/INFY/consolidated/
+INE040A01034,HDFC BANK LIMITED,NSE:HDFCBANK,Active,1720.00,1880.00,1363.55,1310000,19.4,88.65,1.13%,2.80,16.10%,7.60%,0.00,https://www.screener.in/company/HDFCBANK/consolidated/
+INE467B01029,TATA CONSULTANCY SERVICES LIMITED,NSE:TCS,Active,4100.00,4592.25,3591.50,1485000,30.5,134.40,1.40%,15.80,51.50%,64.30%,0.09,https://www.screener.in/company/TCS/consolidated/
+INE883A01011,MRF LIMITED,NSE:MRF,Active,128500.00,151445.00,118000.00,54500,27.2,4724.00,0.16%,3.20,12.50%,16.10%,0.15,https://www.screener.in/company/MRF/consolidated/
